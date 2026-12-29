@@ -1,6 +1,6 @@
 # Sprit-Tracker Berlin
 
-Stündlicher Abgleich der Spritpreise (Diesel, Super E5, E10) für eine Heim-Tankstelle, deren Umkreis (5 km) und ganz Berlin – mit Tagestiefs, Wochenverlauf und typischem Tagesprofil. Dazu eine Umkreissuche für beliebige Adressen in Berlin und Ladesäulen.
+Abgleich (4x täglich und manuell) der Spritpreise (Diesel, Super E5, E10) für eine Heim-Tankstelle, deren Umkreis (5 km) und ganz Berlin – mit Tagestiefs, Wochenverlauf und typischem Tagesprofil. Dazu eine Umkreissuche für beliebige Adressen in Berlin und Ladesäulen.
 
 **Dashboard:** https://mwiemi-dotcom.github.io/diesel-tracker-berlin/ (am Handy „Zum Home-Bildschirm“ hinzufügen)
 

@@ -1,8 +1,8 @@
-name: Spritpreise stündlich
+name: Spritpreise 4x täglich
 
 on:
   schedule:
-    - cron: "23 * * * *"    # jede Stunde zur Minute 23 (UTC)
+    - cron: "23 5,10,15,19 * * *"    # 4x täglich (UTC) = 06:23, 11:23, 16:23, 20:23 Berlin (Winterzeit)
   workflow_dispatch:
 
 permissions:

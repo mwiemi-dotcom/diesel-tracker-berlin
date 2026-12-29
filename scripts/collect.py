@@ -1,4 +1,4 @@
-"""Stündlicher Abruf der aktuellen Spritpreise (Diesel, E5, E10) via Tankerkönig / MTS-K.
+"""Abruf (4x täglich) der aktuellen Spritpreise (Diesel, E5, E10) via Tankerkönig / MTS-K.
 
 Ein Aufruf der list.php (type=all) mit 25 km um Berlin-Mitte deckt ganz Berlin ab.
 Gespeichert werden:
